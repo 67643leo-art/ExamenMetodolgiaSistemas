@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pantalla de Bancos</title>
+
+    <style>
+        .div1{
+            border-radius: 20px;
+            background-color: green;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 20px;
+        }
+
+        .title{
+            color: white;
+            font-family: Arial, Helvetica, sans-serif;
+            margin-bottom: 20px;
+        }
+
+        table{
+            width: 85%;
+            border-collapse: collapse;
+            background-color: white;
+            border-radius: 10px;
+            overflow: hidden;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        th, td{
+            padding: 12px;
+            text-align: center;
+            border-bottom: 1px solid #ddd;
+        }
+
+        th{
+            background-color: #1b5e20;
+            color: white;
+        }
+
+        tr:hover{
+            background-color: #f2f2f2;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="div1">
+        <h1 class="title">Cuentas UDL</h1>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>No. Cuenta</th>
+                    <th>Cliente</th>
+                    <th>Tipo de Cuenta</th>
+                    <th>Saldo</th>
+                    <th>Estado</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>1002345678</td>
+                    <td>Ana López</td>
+                    <td>Ahorro</td>
+                    <td>$12,500.00</td>
+                    <td>Activa</td>
+                </tr>
+                <tr>
+                    <td>1002345689</td>
+                    <td>Carlos Méndez</td>
+                    <td>Nómina</td>
+                    <td>$8,200.00</td>
+                    <td>Activa</td>
+                </tr>
+                <tr>
+                    <td>1002345695</td>
+                    <td>María Hernández</td>
+                    <td>Corriente</td>
+                    <td>$25,000.00</td>
+                    <td>Bloqueada</td>
+                </tr>
+                <tr>
+                    <td>1002345701</td>
+                    <td>Jorge Ramírez</td>
+                    <td>Ahorro</td>
+                    <td>$4,750.00</td>
+                    <td>Activa</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+</body>
+
+</html>

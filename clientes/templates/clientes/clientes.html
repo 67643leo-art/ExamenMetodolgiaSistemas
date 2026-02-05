@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pantalla de Bancos</title>
+
+    <style>
+        .div1{
+            border-radius: 20px;
+            background-color: green;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 20px;
+        }
+
+        .title{
+            color: white;
+            font-family: Arial, Helvetica, sans-serif;
+            margin-bottom: 20px;
+        }
+
+        table{
+            width: 80%;
+            border-collapse: collapse;
+            background-color: white;
+            border-radius: 10px;
+            overflow: hidden;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        th, td{
+            padding: 12px;
+            text-align: center;
+            border-bottom: 1px solid #ddd;
+        }
+
+        th{
+            background-color: #2e7d32;
+            color: white;
+        }
+
+        tr:hover{
+            background-color: #f1f1f1;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="div1">
+        <h1 class="title">Clientes UDL</h1>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>ID Cliente</th>
+                    <th>Nombre</th>
+                    <th>Edad</th>
+                    <th>Correo</th>
+                    <th>Saldo</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>001</td>
+                    <td>Ana López</td>
+                    <td>28</td>
+                    <td>ana.lopez@email.com</td>
+                    <td>$12,500</td>
+                </tr>
+                <tr>
+                    <td>002</td>
+                    <td>Carlos Méndez</td>
+                    <td>35</td>
+                    <td>carlos.m@email.com</td>
+                    <td>$8,200</td>
+                </tr>
+                <tr>
+                    <td>003</td>
+                    <td>María Hernández</td>
+                    <td>42</td>
+                    <td>maria.h@email.com</td>
+                    <td>$25,000</td>
+                </tr>
+                <tr>
+                    <td>004</td>
+                    <td>Jorge Ramírez</td>
+                    <td>31</td>
+                    <td>jorge.r@email.com</td>
+                    <td>$4,750</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+</body>
+
+</html>
